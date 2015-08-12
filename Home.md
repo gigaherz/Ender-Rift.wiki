@@ -20,9 +20,12 @@ The following values are just the defaults, and can be changed in the config fil
 
 ## Multi-block Structure
 
+### Step 1: Place the 3x3x3 structure blocks
+
 ![](https://raw.githubusercontent.com/gigaherz/Ender-Rift/master/src/assets/Structure-1.jpg)
 
 ![](https://raw.githubusercontent.com/gigaherz/Ender-Rift/master/src/assets/Structure-2.jpg)
 
 ![](https://raw.githubusercontent.com/gigaherz/Ender-Rift/master/src/assets/Structure-3.jpg)
 
+### Step 2: Right-click with an Ender-Rift item.
