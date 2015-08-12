@@ -16,3 +16,13 @@ The following values are just the defaults, and can be changed in the config fil
 ### Ender-Rift Casing
 
 ![](https://raw.githubusercontent.com/gigaherz/Ender-Rift/master/src/assets/Rift-Casing-Recipe.jpg)
+
+
+## Multi-block Structure
+
+![](https://raw.githubusercontent.com/gigaherz/Ender-Rift/master/src/assets/Structure-1.jpg)
+
+![](https://raw.githubusercontent.com/gigaherz/Ender-Rift/master/src/assets/Structure-2.jpg)
+
+![](https://raw.githubusercontent.com/gigaherz/Ender-Rift/master/src/assets/Structure-3.jpg)
+
