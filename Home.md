@@ -13,7 +13,7 @@ The following values are just the defaults, and can be changed in the config fil
 
 ![](https://raw.githubusercontent.com/gigaherz/Ender-Rift/master/src/assets/Rift-Orb-Recipe.jpg)
 
-### Ender-Rift Casing
+### Ender-Rift Core
 
 ![](https://raw.githubusercontent.com/gigaherz/Ender-Rift/master/src/assets/Rift-Casing-Recipe.jpg)
 
@@ -28,4 +28,5 @@ The following values are just the defaults, and can be changed in the config fil
 
 ![](https://raw.githubusercontent.com/gigaherz/Ender-Rift/master/src/assets/Structure-3.jpg)
 
-### Step 2: Right-click with an Ender-Rift item.
+### Step 2: Right-click
+Right-click the Ender-Rift Core block with an Ender-Rift item.
