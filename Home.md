@@ -20,6 +20,12 @@ The following values are just the defaults, and can be changed in the config fil
 
 ## Multi-block Structure
 
+Materials needed:
+* 8 Iron Blocks
+* 13 Redstone Blocks
+* An Ender-Rift Core block
+* An Ender-Rift Orb item
+
 ### Step 1: Place the 3x3x3 structure blocks
 
 ![](https://raw.githubusercontent.com/gigaherz/Ender-Rift/master/src/assets/Structure-1.jpg)
