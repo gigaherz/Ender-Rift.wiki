@@ -23,12 +23,11 @@ The following values are just the defaults, and can be changed in the config fil
 
 ![](https://raw.githubusercontent.com/gigaherz/Ender-Rift/master/src/assets/Rift-Casing-Recipe.jpg)
 
-
 ## Multi-block Structure
 
 Materials needed:
 * 8 Iron Blocks
-* 13 Redstone Blocks
+* 12 Redstone Blocks
 * An Ender-Rift Core block
 * An Ender-Rift Orb item
 
