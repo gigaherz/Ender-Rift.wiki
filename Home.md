@@ -7,6 +7,11 @@ The following values are just the defaults, and can be changed in the config fil
 * Insertion power usage: ceil(1.23 + 0.93 * [number of items already in the rift]) RF 
 * Extraction power usage: ceil(0.97 + 0.013 * [number of items already in the rift]) RF 
 
+## Tutorial Videos
+
+[![Rift structure creation tutorial](http://img.youtube.com/vi/pAwD6MItuMQ/0.jpg)](http://www.youtube.com/watch?v=pAwD6MItuMQ "Rift structure creation tutorial")
+https://youtu.be/pAwD6MItuMQ
+
 ## Recipes
 
 ### Ender-Rift Orb
