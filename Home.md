@@ -10,7 +10,8 @@ The following values are just the defaults, and can be changed in the config fil
 ## Tutorial Videos
 
 [![Rift structure creation tutorial](http://img.youtube.com/vi/pAwD6MItuMQ/0.jpg)](http://www.youtube.com/watch?v=pAwD6MItuMQ "Rift structure creation tutorial")
-https://youtu.be/pAwD6MItuMQ
+
+[![Rift structure creation tutorial](http://img.youtube.com/vi/TMHLlrg4nEw/0.jpg)](http://www.youtube.com/watch?v=TMHLlrg4nEw "Rift structure creation tutorial")
 
 ## Recipes
 
