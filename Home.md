@@ -23,6 +23,14 @@ The following values are just the defaults, and can be changed in the config fil
 
 ![](https://raw.githubusercontent.com/gigaherz/Ender-Rift/master/src/assets/Rift-Casing-Recipe.jpg)
 
+### Rift Interface
+
+![](https://raw.githubusercontent.com/gigaherz/Ender-Rift/master/src/assets/Interface-Recipe.jpg)
+
+### Rudimentary Generator
+
+![](https://raw.githubusercontent.com/gigaherz/Ender-Rift/master/src/assets/Generator-Recipe.jpg)
+
 ## Multi-block Structure
 
 Materials needed:
