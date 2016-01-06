@@ -1,11 +1,6 @@
 # Welcome to the Ender-Rift Wiki.
 
-## Power Consumption Rates
-
-The following values are just the defaults, and can be changed in the config file.
-
-* Insertion power usage: ceil(1.23 + 0.93 * [number of items already in the rift]) RF 
-* Extraction power usage: ceil(0.97 + 0.013 * [number of items already in the rift]) RF 
+In this page, you will find information on how to craft and assemble the multi-block structure.
 
 ## Tutorial Videos
 
