@@ -2,11 +2,17 @@
 
 In this page I will try to explain the reasoning behind the Automation API, and how it is meant to be used.
 
-## Reasoning and motivation
+## Reasoning, motivation and design
 
 I developed this small API because the standard `IInventory` api was unfit for my block, which requires precise control over how many items are inserted or extracted.
 
-## Design
+I wanted an API that was purely for automation purposes, which means it should not need to worry about slots or stack limits: the consumer should just indicate what it wants to do, and if the operation is requesting items, how many. Inventory management operations, such as changing the slot contents, or clearing the inventory, are not just out of the scope, but actually harmful for the automation providers, because using those functions makes it impossible to control the cost of adding or removing items.
+
+To satisfy the need to insert items, the API would contain a "push" operation, which would take an ItemStack, and return the remaining items the inventory was unable to accept. A null return value would indicate no items remained.
+
+To satisfy the need to extract items, the API would contain a "pull" operation, which would take a limit, and a predicate function, so that the inventory can return the first accepted stack, and return up to the requested item count. The returned items may be less than the requested, or even null, to indicate no items matching the predicate were found.
+
+## Implementation
 
 The main interface in the API is `IInventoryAutomation`. It looks like this:
 ```Java
