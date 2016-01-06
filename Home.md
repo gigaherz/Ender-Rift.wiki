@@ -1,4 +1,4 @@
-Welcome to the Ender-Rift Wiki.
+# Welcome to the Ender-Rift Wiki.
 
 ## Power Consumption Rates
 
