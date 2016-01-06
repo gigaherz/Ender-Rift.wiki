@@ -46,17 +46,17 @@ Their usage should be obvious. A big thing to not is that the returned stacks **
 
 For a new `TileEntity`, implement `IInventoryAutomation`, and optionally `IBrowsableInventory`. Reference implementations exist in `AutomationHelper`, but the exact implementation can be tweaked to fit the needs of the machine.
 
-For an existing `TileEntity` design, you should implement `IInventoryAutomation` like above, but instead of implementing the functions manually, you can forward them to an `AutomationHelper` instance, which will perform the insertions and removals for you. Because you can't use "this" in the constructor, I suggest a getter like the following:
+For an existing `TileEntity` design, you should implement `IInventoryAutomation` like above, but instead of implementing the functions manually, you can forward them to an `AutomationHelper` instance, which will perform the insertions and removals for you. To avoid allocating the wrapper unnecessarily, I suggest using a getter like the following, in the forwarding functions:
 ```Java
-    private IInventoryAutomation automation;
-    public IInventoryAutomation getAutomation()
+private IInventoryAutomation automation;
+public IInventoryAutomation getAutomation()
+{
+    if(automation == null)
     {
-        if(automation == null)
-        {
-            automation = new AutomationHelper(this);
-        }
-        return automation;
+        automation = new AutomationHelper(this);
     }
+    return automation;
+}
 ```
 
 If you want to avoid exporting `IInventory` but also want to avoid writing new code, you could move the existing `IInventory` implementation to an inner class, and wrap that implementation with the `AutomationHelper`, instead of the `TileEntity` itself.
